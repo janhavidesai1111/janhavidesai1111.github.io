@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Janhavi Desai, WordPress and Shopify Developer with 3 years of experience." />
+  <title>Janhavi Desai | WordPress & Shopify Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#17211f;--muted:#64716d;--paper:#f6f7f3;--white:#fff;--green:#b8d6c8;--deep:#244d40;--line:#e3e9e4;--accent:#d9e9df}
+    *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+    body{font-family:"DM Sans",sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(246,247,243,.9);backdrop-filter:blur(14px);border-bottom:1px solid rgba(227,233,228,.8)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font:800 18px Manrope,sans-serif;letter-spacing:-.6px}.brand span{color:#56816d}
+    .navlinks{display:flex;gap:28px;align-items:center;font-size:13px;color:#52615b}
+    .navlinks a:hover{color:var(--deep)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:999px;background:var(--deep);color:white;font-size:13px;font-weight:700;transition:.2s}
+    .nav-cta:hover,.btn:hover{background:#17382e;transform:translateY(-2px)}
+    .menu{display:none;border:0;background:none;font-size:25px}
+    .hero{padding:92px 0 82px;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:470px;height:470px;border-radius:50%;background:radial-gradient(circle,var(--accent),transparent 68%);right:-140px;top:-90px;z-index:-1}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--deep);font-size:12px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase}
+    .dot{width:7px;height:7px;background:#6d9b80;border-radius:50%}
+    h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-1.5px;line-height:1.12}
+    h1{font-size:clamp(46px,7vw,82px);max-width:800px;margin:22px 0 20px;font-weight:800}
+    h1 em{font-style:normal;color:#56816d}
+    .hero p{max-width:630px;color:var(--muted);font-size:17px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn.secondary{background:transparent;color:var(--deep);border:1px solid #b8c9be}
+    .btn.secondary:hover{background:#e9f0eb}
+    .hero-meta{display:flex;gap:30px;margin-top:56px;flex-wrap:wrap}
+    .meta{border-left:2px solid #b8d6c8;padding-left:13px}
+    .meta strong{display:block;font:800 20px Manrope}.meta small{color:var(--muted);font-size:12px}
+    section{padding:82px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:34px}
+    .kicker{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:#6a8b78;font-weight:800;margin-bottom:12px}
+    h2{font-size:clamp(32px,4vw,48px)}
+    .section-head p{max-width:420px;color:var(--muted);font-size:14px}
+    .about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:55px;align-items:start}
+    .about-card{background:#eaf0eb;border-radius:26px;padding:35px;min-height:270px;position:relative;overflow:hidden}
+    .about-card:after{content:"JD";position:absolute;right:5px;bottom:-56px;font:800 180px Manrope;color:rgba(36,77,64,.08)}
+    .about-card .quote{font:700 25px/1.35 Manrope;max-width:360px;position:relative;z-index:1}
+    .about-copy p{color:var(--muted);margin-bottom:16px}
+    .about-copy strong{color:var(--ink)}
+    .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+    .chip{border:1px solid #d5e0d8;background:#fff;border-radius:99px;padding:8px 13px;font-size:12px;color:#40574c}
+    .projects{background:#eef2ed}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .project{background:white;border:1px solid var(--line);border-radius:22px;padding:25px;min-height:205px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}
+    .project:hover{transform:translateY(-5px);box-shadow:0 16px 35px rgba(32,60,46,.08)}
+    .project-top{display:flex;justify-content:space-between;align-items:center}
+    .project-no{font:700 12px Manrope;color:#8a9c91}
+    .project-type{font-size:10px;text-transform:uppercase;letter-spacing:1.4px;color:#6e8d7b;font-weight:800}
+    .project h3{font-size:24px;margin:23px 0 7px;letter-spacing:-.7px}
+    .project p{font-size:13px;color:var(--muted);max-width:440px}
+    .project-link{display:inline-flex;align-items:center;gap:8px;color:var(--deep);font-size:13px;font-weight:700;margin-top:22px}
+    .project-link span{font-size:18px;transition:.2s}.project:hover .project-link span{transform:translate(3px,-3px)}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .skill-group{border:1px solid var(--line);background:white;border-radius:18px;padding:22px}
+    .skill-group h3{font-size:17px;letter-spacing:-.4px;margin-bottom:14px}
+    .skill-group ul{list-style:none;display:grid;gap:8px;color:var(--muted);font-size:13px}
+    .skill-group li:before{content:"↗";color:#6d9b80;margin-right:8px;font-weight:700}
+    .experience{background:#eef2ed}
+    .timeline{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .job{background:white;border:1px solid var(--line);border-radius:20px;padding:26px}
+    .job-date{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#6e8d7b;font-weight:800}
+    .job h3{font-size:23px;margin:10px 0 4px}
+    .company{font-size:13px;color:var(--muted);margin-bottom:18px}
+    .job ul{padding-left:18px;color:var(--muted);font-size:13px}
+    .job li{margin:7px 0}
+    .education-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .education{padding:23px;border:1px solid var(--line);border-radius:18px;background:white}
+    .education h3{font-size:18px;letter-spacing:-.4px;margin-bottom:6px}
+    .education p{font-size:13px;color:var(--muted)}
+    .contact{background:var(--deep);color:white}
+    .contact .kicker{color:#b8d6c8}
+    .contact h2{max-width:650px;margin-bottom:17px}
+    .contact p{color:#d2e0d8;max-width:550px}
+    .contact-row{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-top:35px;flex-wrap:wrap}
+    .contact-details{display:flex;gap:24px;flex-wrap:wrap;font-size:13px;color:#e1ebe5}
+    .contact .btn{background:white;color:var(--deep)}
+    footer{background:#17382e;color:#b8c9be;padding:20px 0;font-size:12px}
+    footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){
+      .navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:var(--paper);padding:22px;flex-direction:column;border-bottom:1px solid var(--line)}
+      .navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}
+      .hero{padding:70px 0 60px}.hero-meta{margin-top:38px;gap:18px}
+      section{padding:62px 0}.section-head{display:block}.section-head p{margin-top:15px}
+      .about-grid,.timeline{grid-template-columns:1fr;gap:18px}
+      .project-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:1fr 1fr}
+      .education-grid{grid-template-columns:1fr}
+    }
+    @media(max-width:460px){.wrap{width:min(100% - 30px,1120px)}.skills-grid{grid-template-columns:1fr}.hero p{font-size:15px}.contact-row{align-items:start}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">JANHAVI<span>.</span></a>
+      <div class="navlinks" id="navlinks">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#contact">Let's connect ↗</a>
+      <button class="menu" aria-label="Open navigation" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+    </nav>
+  </div>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow"><span class="dot"></span> WordPress & Shopify Developer</div>
+      <h1>Building thoughtful<br><em>digital experiences.</em></h1>
+      <p>Hi, I'm Janhavi Desai — a Web Developer with 3 years of experience creating, customizing, and maintaining responsive websites with WordPress, Shopify, and Wix.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#projects">Explore my work ↗</a>
+        <a class="btn secondary" href="mailto:janhavidesai1111@gmail.com">Get in touch</a>
+      </div>
+      <div class="hero-meta">
+        <div class="meta"><strong>3 Years</strong><small>Web development experience</small></div>
+        <div class="meta"><strong>WordPress</strong><small>Elementor & page builders</small></div>
+        <div class="meta"><strong>Shopify</strong><small>Theme & store customization</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div><div class="kicker">A little about me</div><h2>Design-minded.<br>Detail-focused.</h2></div><p>I combine practical development skills with an eye for clean layouts and user-friendly website experiences.</p></div>
+      <div class="about-grid">
+        <div class="about-card"><div class="quote">“I turn client requirements into responsive, easy-to-use websites.”</div></div>
+        <div class="about-copy">
+          <p>I'm a dedicated Web Developer experienced in developing, designing, customizing, and maintaining websites across <strong>WordPress, Shopify, and Wix</strong>.</p>
+          <p>My work includes building pages with Elementor and other page builders, customizing website layouts and functionality, and connecting third-party tools to streamline workflows.</p>
+          <p>I have also worked on form integrations and automated data transfer using <strong>Forminator, webhooks, Zapier, and Smokeball</strong>.</p>
+          <div class="chips"><span class="chip">Responsive design</span><span class="chip">Theme customization</span><span class="chip">Automation</span><span class="chip">Client-focused delivery</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="wrap">
+      <div class="section-head"><div><div class="kicker">Selected work</div><h2>Projects I've worked on.</h2></div><p>A selection of client websites from my WordPress and Shopify development experience.</p></div>
+      <div class="project-grid">
+        <article class="project"><div><div class="project-top"><span class="project-no">01 / WORDPRESS</span><span class="project-type">Website</span></div><h3>CuraLife Cancer</h3><p>Client website project included in my WordPress development portfolio.</p></div><a class="project-link" href="https://curalifecancer.co.in/" target="_blank" rel="noopener">Visit website <span>↗</span></a></article>
+        <article class="project"><div><div class="project-top"><span class="project-no">02 / WORDPRESS</span><span class="project-type">Website</span></div><h3>Raman Sethi</h3><p>Client website project included in my WordPress development portfolio.</p></div><a class="project-link" href="https://ramansethi.com.au/" target="_blank" rel="noopener">Visit website <span>↗</span></a></article>
+        <article class="project"><div><div class="project-top"><span class="project-no">03 / WORDPRESS</span><span class="project-type">Website</span></div><h3>Hampton Dental Surgery</h3><p>Responsive website project developed around client requirements.</p></div><a class="project-link" href="https://hamptondentalsurgery.com.au/" target="_blank" rel="noopener">Visit website <span>↗</span></a></article>
+        <article class="project"><div><div class="project-top"><span class="project-no">04 / WORDPRESS</span><span class="project-type">Website</span></div><h3>Bayside Technologies</h3><p>Website project included in my professional experience portfolio.</p></div><a class="project-link" href="https://www.baysidetechnologies.com.au/" target="_blank" rel="noopener">Visit website <span>↗</span></a></article>
+        <article class="project"><div><div class="project-top"><span class="project-no">05 / WORDPRESS</span><span class="project-type">Website</span></div><h3>Askin Studio</h3><p>Client website project included in my WordPress development portfolio.</p></div><a class="project-link" href="https://askinstudio.com.au/" target="_blank" rel="noopener">Visit website <span>↗</span></a></article>
+        <article class="project"><div><div class="project-top"><span class="project-no">06 / SHOPIFY</span><span class="project-type">E-commerce</span></div><h3>Natural Form</h3><p>Shopify website developed and customized according to client requirements.</p></div><a class="project-link" href="https://naturalform.com/" target="_blank" rel="noopener">Visit website <span>↗</span></a></article>
+        <article class="project"><div><div class="project-top"><span class="project-no">07 / SHOPIFY</span><span class="project-type">E-commerce</span></div><h3>With Harper Lu</h3><p>Shopify project focused on store layouts and design customization.</p></div><a class="project-link" href="https://withharperlu.com.au/" target="_blank" rel="noopener">Visit website <span>↗</span></a></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head"><div><div class="kicker">What I work with</div><h2>Skills & tools.</h2></div><p>Tools and technologies I use to build, customize, connect, and maintain websites.</p></div>
+      <div class="skills-grid">
+        <div class="skill-group"><h3>Website platforms</h3><ul><li>WordPress Development</li><li>Shopify Development</li><li>Wix Website Development</li></ul></div>
+        <div class="skill-group"><h3>Page builders</h3><ul><li>Elementor</li><li>Gutenberg (Block Editor)</li><li>Bricks Builder</li><li>WPBakery Page Builder</li></ul></div>
+        <div class="skill-group"><h3>Front-end</h3><ul><li>HTML5</li><li>CSS3</li><li>Responsive Website Design</li><li>Website Layout Customization</li></ul></div>
+        <div class="skill-group"><h3>Theme & plugins</h3><ul><li>WordPress Theme Customization</li><li>Shopify Theme Customization</li><li>WordPress Plugin Integration</li><li>Shopify App Integration</li></ul></div>
+        <div class="skill-group"><h3>Integrations & automation</h3><ul><li>Third-Party Integrations</li><li>Zapier Automation</li><li>Forminator Form Integration</li><li>Webhook Integration</li><li>Smokeball Integration</li></ul></div>
+        <div class="skill-group"><h3>Professional strengths</h3><ul><li>Website Maintenance</li><li>Client Requirement Implementation</li><li>User-friendly layouts</li><li>Workflow efficiency</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience" id="experience">
+    <div class="wrap">
+      <div class="section-head"><div><div class="kicker">My journey</div><h2>Experience.</h2></div><p>Professional experience building and customizing websites for client needs.</p></div>
+      <div class="timeline">
+        <article class="job"><div class="job-date">2024 – July 2026</div><h3>Web Developer</h3><div class="company">IP Websoft</div><ul><li>Developed and customized responsive websites using WordPress and Shopify.</li><li>Designed visually appealing, user-friendly websites using Elementor and other page builders.</li><li>Customized website layouts, sections, and functionality based on client requirements.</li><li>Integrated third-party applications and automation tools using Zapier, Forminator, and Smokeball.</li><li>Implemented form integrations and automated data transfer using webhooks and Zapier.</li></ul></article>
+        <article class="job"><div class="job-date">2023 – 2024</div><h3>Shopify Developer</h3><div class="company">Walstar Technologies</div><ul><li>Developed and customized Shopify websites according to client requirements.</li><li>Worked on Shopify themes, website layouts, and design customization.</li><li>Designed responsive WordPress websites using Elementor.</li><li>Focused on creating clean layouts and user-friendly website experiences.</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <div class="section-head"><div><div class="kicker">Education</div><h2>Learning foundation.</h2></div></div>
+      <div class="education-grid">
+        <div class="education"><h3>B.Tech in Computer Science</h3><p>Shivaji University · 2021 – 2023</p></div>
+        <div class="education"><h3>Computer Diploma</h3><p>MSBTE · 2017 – 2020</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="kicker">Have a project or opportunity?</div>
+      <h2>Let's build something useful together.</h2>
+      <p>I'm open to WordPress, Shopify, and web development opportunities. Feel free to reach out to discuss a role or project.</p>
+      <div class="contact-row">
+        <div class="contact-details"><a href="mailto:janhavidesai1111@gmail.com">✉ janhavidesai1111@gmail.com</a><a href="tel:+918308801149">☎ +91 83088 01149</a><span>⌖ Karad, Maharashtra, India</span></div>
+        <a class="btn" href="mailto:janhavidesai1111@gmail.com">Contact me ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> Janhavi Desai. All rights reserved.</span><span>WordPress · Shopify · Web Development</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));</script>
+</body>
+</html>
